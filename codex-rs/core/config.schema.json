@@ -352,10 +352,10 @@
             "experimental_windows_sandbox": {
               "type": "boolean"
             },
-            "image_generation": {
+            "fast_mode": {
               "type": "boolean"
             },
-            "fast_mode": {
+            "image_generation": {
               "type": "boolean"
             },
             "image_detail_original": {
@@ -1742,10 +1742,10 @@
         "experimental_windows_sandbox": {
           "type": "boolean"
         },
-        "image_generation": {
+        "fast_mode": {
           "type": "boolean"
         },
-        "fast_mode": {
+        "image_generation": {
           "type": "boolean"
         },
         "image_detail_original": {
