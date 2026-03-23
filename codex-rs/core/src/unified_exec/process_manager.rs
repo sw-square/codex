@@ -51,7 +51,7 @@ use crate::unified_exec::process::OutputHandles;
 use crate::unified_exec::process::SpawnLifecycleHandle;
 use crate::unified_exec::process::UnifiedExecProcess;
 
-const UNIFIED_EXEC_ENV: [(&str, &str); 10] = [
+const UNIFIED_EXEC_ENV: [(&str, &str); 11] = [
     ("NO_COLOR", "1"),
     ("TERM", "dumb"),
     ("LANG", "C.UTF-8"),
@@ -62,6 +62,7 @@ const UNIFIED_EXEC_ENV: [(&str, &str); 10] = [
     ("GIT_PAGER", "cat"),
     ("GH_PAGER", "cat"),
     ("CODEX_CI", "1"),
+    ("AGENT", "codex"),
 ];
 
 /// Test-only override for deterministic unified exec process IDs.

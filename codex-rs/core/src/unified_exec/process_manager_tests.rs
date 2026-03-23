@@ -17,6 +17,7 @@ fn unified_exec_env_injects_defaults() {
         ("GIT_PAGER".to_string(), "cat".to_string()),
         ("GH_PAGER".to_string(), "cat".to_string()),
         ("CODEX_CI".to_string(), "1".to_string()),
+        ("AGENT".to_string(), "codex".to_string()),
     ]);
 
     assert_eq!(env, expected);
